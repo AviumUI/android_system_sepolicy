@@ -1907,3 +1907,8 @@ ro.arm64.memtag.bootctl_supported u:object_r:arm64_memtag_bootctl_prop:s0 exact 
 
 # Wallet properties
 ro.gms.wallet.se_capability u:object_r:wallet_prop:s0 exact int
+
+# Calculated once by init from this boot's loaded AVB metadata.
+ro.keystore.routed_attestation.vbmeta.digest   u:object_r:keystore_boot_identity_prop:s0 exact string
+ro.keystore.routed_attestation.vbmeta.hash_alg u:object_r:keystore_boot_identity_prop:s0 exact string
+ro.keystore.routed_attestation.vbmeta.size     u:object_r:keystore_boot_identity_prop:s0 exact string
