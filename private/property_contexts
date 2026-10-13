@@ -1668,6 +1668,9 @@ keystore.crash_count u:object_r:keystore_diagnostics_prop:s0 exact int
 # Tracks whether Keystore has successfully sent the module info hash to (V4+) KeyMints.
 keystore.module_hash.sent u:object_r:keystore_diagnostics_prop:s0 exact bool
 
+# Tracks early boot end for routed attestation devices within the current boot.
+keystore.tee_routed_attestation.early_boot_ended u:object_r:keystore_routed_attestation_prop:s0 exact bool
+
 # Configure the means by which we protect the L0 key from the future
 ro.keystore.boot_level_key.strategy u:object_r:keystore_config_prop:s0 exact string
 
