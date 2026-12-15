@@ -42,6 +42,13 @@ filegroup {
 }
 
 filegroup {
+    name: "com.avium.loshalshim-file_contexts",
+    srcs: [
+        "com.avium.loshalshim-file_contexts",
+    ],
+}
+
+filegroup {
     name: "com.android.sdkext-file_contexts",
     srcs: [
         "com.android.sdkext-file_contexts",
