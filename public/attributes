@@ -488,3 +488,11 @@ attribute vulkan_sphal_domain;
 expandattribute vulkan_sphal_domain false;
 
 ') # starting_at_board_api(202604)
+
+# Dedicated Avium mount namespace manager; assigned by system_ext policy.
+attribute avium_mountns_domain;
+expandattribute avium_mountns_domain false;
+
+# Avium block image/device manager.
+attribute avium_blockd_domain;
+expandattribute avium_blockd_domain false;

@@ -54,6 +54,7 @@ full_treble_only(`
     # Limit access to /vendor/app
     neverallow {
         coredomain
+        -avium_mountns_domain
         -appdomain
         -artd
         -dex2oat
@@ -72,6 +73,7 @@ full_treble_only(`
 full_treble_only(`
     neverallow {
         coredomain
+        -avium_mountns_domain
         -appdomain
         -artd
         -dex2oat
@@ -95,6 +97,7 @@ full_treble_only(`
     # Limit access to /vendor/overlay
     neverallow {
         coredomain
+        -avium_mountns_domain
         -appdomain
         -artd
         -dex2oat
@@ -143,6 +146,8 @@ full_treble_only(`
   # /proc
   neverallow {
     coredomain
+    -avium_mountns_domain
+    -avium_blockd_domain
     -init
     -vold
   } proc:file no_rw_file_perms;

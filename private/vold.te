@@ -381,6 +381,7 @@ allow vold vendor_apex_file:file r_file_perms;
 
 neverallow {
     domain
+    -avium_blockd_domain
     -system_server
     -vdc
     -vold
@@ -419,17 +420,20 @@ neverallowxperm {
 # Only vold should ever add/remove file-based encryption keys.
 neverallowxperm {
   domain
+  -avium_blockd_domain
   -vold
 } data_file_type:dir ioctl { FS_IOC_ADD_ENCRYPTION_KEY FS_IOC_REMOVE_ENCRYPTION_KEY FS_IOC_GET_ENCRYPTION_KEY_STATUS };
 
 neverallow {
     domain
+    -avium_blockd_domain
     -vold
     -vold_prepare_subdirs
 } vold_data_file:dir ~{ open create read getattr setattr search relabelfrom relabelto ioctl };
 
 neverallow {
     domain
+    -avium_blockd_domain
     -init
     -vold
     -vold_prepare_subdirs
@@ -437,6 +441,7 @@ neverallow {
 
 neverallow {
     domain
+    -avium_blockd_domain
     -apexd
     -init
     -vold
@@ -444,6 +449,7 @@ neverallow {
 
 neverallow {
     domain
+    -avium_blockd_domain
     -kernel
     -vold
     -vold_prepare_subdirs
@@ -451,6 +457,7 @@ neverallow {
 
 neverallow {
     domain
+    -avium_blockd_domain
     -apexd
     -init
     -vold
@@ -459,6 +466,7 @@ neverallow {
 
 neverallow {
     domain
+    -avium_blockd_domain
     -apexd
     -init
     -kernel
