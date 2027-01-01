@@ -679,6 +679,7 @@ se_policy_binary {
     name: "precompiled_sepolicy_without_vendor",
     srcs: [":precompiled_sepolicy_without_vendor_srcs"],
     installable: false, // used only for Treble labeling tests
+    permissive_domains_on_user_builds: ["su"],
 }
 
 filegroup {
@@ -833,6 +834,7 @@ se_policy_binary {
     srcs: [":base_product_sepolicy.cil"],
     product_specific: true,
     installable: false,
+    permissive_domains_on_user_builds: ["su"],
 }
 
 se_policy_cil {

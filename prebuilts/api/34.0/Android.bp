@@ -90,4 +90,5 @@ se_policy_binary {
     name: "34.0_plat_policy",
     srcs: [":34.0_plat_policy.cil"],
     installable: false,
+    permissive_domains_on_user_builds: ["su"],
 }
